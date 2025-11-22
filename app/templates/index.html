@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2 class="text-xl mb-2">Seleccione torneo</h2>
+  <ul>
+  {% for t in torneos %}
+    <li>{{ t.nombre }} - {{ t.temporada }}</li>
+  {% else %}
+    <li>No hay torneos</li>
+  {% endfor %}
+  </ul>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Torneos</h2>
+  <form action="/torneos/create" method="post">
+    <input name="nombre" placeholder="Nombre torneo" required />
+    <input name="temporada" placeholder="Temporada" required />
+    <button type="submit">Crear</button>
+  </form>
+  <ul>{% for t in torneos %}<li>{{ t.nombre }} - {{ t.temporada }}</li>{% endfor %}</ul>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Jugadores</h2>
+  <form action="/jugadores/create" method="post" enctype="multipart/form-data">
+    <input name="nombres" placeholder="Nombres" required />
+    <input name="cedula" placeholder="Cédula" required />
+    <input type="file" name="file" />
+    <button type="submit">Crear</button>
+  </form>
+  <ul>{% for p in players %}<li>{{ p.nombres }} - {{ p.cedula }}</li>{% endfor %}</ul>
+{% endblock %}

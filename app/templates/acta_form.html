@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Generar acta (vista simple)</h2>
+  <form action="/actas/generate" method="post">
+    <input name="match_id" placeholder="match id" required />
+    <input name="club_local" placeholder="Local" required />
+    <input name="club_visit" placeholder="Visitante" required />
+    <textarea name="players_local" placeholder="jug1|jug2|jug3"></textarea>
+    <textarea name="players_visit" placeholder="jug1|jug2"></textarea>
+    <button type="submit">Generar PDF</button>
+  </form>
+{% endblock %}

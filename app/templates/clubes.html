@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Clubes</h2>
+  <form action="/clubes/create" method="post" enctype="multipart/form-data">
+    <input name="nombre" placeholder="Nombre club" required />
+    <input type="file" name="file" />
+    <button type="submit">Crear</button>
+  </form>
+  <ul>{% for c in clubs %}<li>{{ c.nombre }}</li>{% endfor %}</ul>
+{% endblock %}
